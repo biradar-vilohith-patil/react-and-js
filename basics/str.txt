@@ -1,0 +1,16 @@
+Story of strings 
+Strings can be created as 1.primitives 
+ex: const a = "ghjkl";
+2.Objects (using String() constructor)
+  const b = new String("Object iam");
+
+=> accessing a char from string : 2 ways
+let s = "Str"
+1. s.charAt(0)
+2.s[1]
+
+
+=> string comparisions
+1. "a" < "b"  (Using symbols like > , < , <= , >=)
+2. for symbols == and === , the strings must be in same case as they are case sensitive ,,
+
